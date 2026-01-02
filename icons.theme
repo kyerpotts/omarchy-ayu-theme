@@ -1,0 +1,13 @@
+# Icon theme for Ayu Dark
+# Recommended icon themes that pair well with Ayu Dark:
+
+# Option 1: Papirus Dark (recommended)
+# Install: sudo pacman -S papirus-icon-theme
+# gtk-icon-theme-name=Papirus-Dark
+
+# Option 2: Adwaita
+gtk-icon-theme-name=Adwaita
+
+# Option 3: Tela Dark
+# Install from AUR: yay -S tela-icon-theme
+# gtk-icon-theme-name=Tela-dark
